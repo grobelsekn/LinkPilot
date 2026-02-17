@@ -1,0 +1,39 @@
+# Build artifacts
+bin/
+obj/
+[Bb]uild/
+[Ll]og*/
+[Dd]ebug/
+[Rr]elease/
+
+# Visual Studio / IDE
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet / Packages
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Dotnet CLI
+*.deps.json
+*.xml
+*.dll
+*.exe
+*.pdb
+*.dbmdl
+*.cache
+
+# Others
+node_modules/
+*.log
+*.tmp
+*.bak
+Thumbs.db
